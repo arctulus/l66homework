@@ -1,0 +1,13 @@
+framework:
+    messenger:
+        transports:
+            sync: 'sync://'
+
+        routing:
+            App\Product\Domain\Event\ProductPriceChanged: sync
+
+when@test:
+    framework:
+        messenger:
+            transports:
+                sync: 'in-memory://'
